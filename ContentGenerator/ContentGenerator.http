@@ -1,6 +1,0 @@
-@ContentGenerator_HostAddress = http://localhost:5006
-
-GET {{ContentGenerator_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
